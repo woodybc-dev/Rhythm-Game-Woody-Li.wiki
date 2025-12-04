@@ -1,0 +1,1 @@
+* Welcome to the Rhythm-Game wiki! This game was made by Brooke Woody and Xingyu (Silas) Li! 
