@@ -5,6 +5,7 @@ After reset, it waits 1 second with no notes. Then it shows three phases, each l
 * visible_phase = 0 → READY
 * visible_phase = 1 → SET
 * visible_phase = 2 → GO
+
 When the GO phase is done, visible_phase becomes 3, and the notes start.
 
 2. Note Pattern (What Lanes Are Used)
@@ -14,6 +15,7 @@ First 16 notes:
 * 2nd cycle: lanes 1, 2, 3, 4
 * 3rd cycle: lanes 4, 3, 2, 1
 * 4th cycle: lanes 4, 3, 2, 1
+
 Then the same 16-note pattern repeats (total 32 events). Each event chooses a lane (ev_lane) based on event_index.
 
 3. Spawning Notes Over Time
@@ -28,6 +30,7 @@ Every frame (while the chart is running), if a lane is active, its note_rowX inc
 * 1× speed → move 1 row/frame
 * 2× speed → move 2 rows/frame
 * 3× speed → move 3 rows/frame
+
 When a note reaches the bottom area, it is turned off (note_activeX = 0), so it disappears.
 
 5. Hit Detection (Single Notes)
