@@ -1,4 +1,4 @@
-vga_frame_driver is the module that connects your VGA timing system to your game’s drawing logic. It works together with vga_driver and adds a framebuffer so your game can draw pixels smoothly without flicker.
+vga_frame_driver is the module that connects the VGA timing system to the game’s drawing logic. It works together with vga_driver and adds a framebuffer so your game can draw pixels smoothly without flicker.
 
 1. Uses vga_driver to Get Pixel Coordinates & Sync Signals
 It instantiates vga_driver to get 
@@ -19,7 +19,7 @@ Two memory buffers exist, buffer 0 and buffer 1. Each frame, one buffer is displ
 
 4. Accepts Pixel Writes From the Game Logic
 
-Your rhythm game writes to the framebuffer using address, data, and write-enable. Whenever the_vga_draw_frame_write_a_pixel = 1, the module stores that pixel into the draw buffer. This is how modules like rhythm_drawer draw lanes, notes, overlays, text, etc.
+The rhythm game writes to the framebuffer using address, data, and write-enable. Whenever the_vga_draw_frame_write_a_pixel = 1, the module stores that pixel into the draw buffer. This is how modules like rhythm_drawer draw lanes, notes, overlays, text, etc.
 
 5. Reads the Correct Pixel to Output to VGA
 
