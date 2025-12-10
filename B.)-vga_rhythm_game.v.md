@@ -1,4 +1,4 @@
-This top module code This module combines controls, graphics, scoring, and game logic to run a complete 4-lane rhythm game on the DE1-SoC board. The module is the main controller that reads switches and keys, chooses the chart and speed, draws the game screen, tracks hits and score, and displays results at the end.
+This is a top module that combines controls, graphics, scoring, and game logic to run a complete 4-lane rhythm game on the DE1-SoC board. The module is the main controller that reads switches and keys, chooses the chart and speed, draws the game screen, tracks hits and score, and displays results at the end.
 
 1. For inputs and controls, KEY[3:0] are the hit buttons for the four lanes; SW[9] enables or disables reset on KEY[0]; SW[2] selects the chart (Chart 1 or Chart 2); SW[1:0] selects note speed (1×, 2×, or 3×).
 
