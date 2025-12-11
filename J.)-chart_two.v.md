@@ -1,4 +1,4 @@
-chart_two is the note script for Chart 2. It adds double-hit notes (two lanes at once) on top of the single-note behavior from Chart 1. This module runs a pattern of mixed single and double notes, controls their falling speed, detects single and double hits correctly (double = 2 pulses), handles READY/SET/GO, and will end the game when the entire chart is finished.
+This module is the note script for Chart 2. It adds double-hit notes (two lanes at once) on top of the single-note behavior from Chart 1. This module runs a pattern of mixed single and double notes, controls their falling speed, detects single and double hits correctly (double = 2 pulses), handles READY/SET/GO, and will end the game when the entire chart is finished.
 
 1. Start → READY / SET / GO (Just like chart_one)
 
