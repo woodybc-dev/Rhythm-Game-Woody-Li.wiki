@@ -1,4 +1,4 @@
-rhythm_drawer is the heart of the rhythm game. It is responsible for everything the player sees on VGA and everything that happens during gameplay.
+This module is the heart of the rhythm game. It is responsible for everything the player sees on VGA and everything that happens during gameplay.
 This module selects and runs the chart, it loads either module chart_1 or chart_2 depending on SW2. rhythm_drawer receives all note positions, active flags, and hit pulses from these chart modules.
 
 1. This module moves notes and detects hits. Every video frame, notes fall down the screen at a speed set by SW1–SW0 (1×, 2×, 3×). If the player presses the correct lane key while the note overlaps the hit line, the chart module sends a hit pulse. rhythm_drawer forwards this hit pulse to the score system.
