@@ -1,3 +1,1 @@
-* M & N on end screen.
-* Tiny vertical “ghost line” on the far left when a note is in the far-right lane. 
-* Top “single pixel” on each white separator.
+While overall we were pleased by the result of our game there were a few things that were reflected on. Our possible improvements to our game are in the VGA display. One idea we had is a possible change in our font as letters could easily be mixed up, such as M and N. If this was improved on we would have a cleaner, more polished results display. We also noted a small vertical ghost line on the far left of the screen as notes would fall occasionally. Lastly, in our design there is small white pixel highlight on the top of each lane that we could have taken more time to fix. All in all, we were happy with the functionality of the game and did not note possible changes in the implement of the physical gameplay. 
