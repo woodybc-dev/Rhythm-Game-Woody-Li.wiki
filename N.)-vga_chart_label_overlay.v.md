@@ -1,4 +1,4 @@
-vga_chart_label_overlay is a small VGA drawing module that displays the text "CHART 1" or "CHART 2" on the screen, depending on which chart is selected.
+Thus overlay is a small VGA drawing module that displays the text "CHART 1" or "CHART 2" on the screen, depending on which chart is selected.
 
 1. Uses a Tiny 3×5 Pixel Font
 
