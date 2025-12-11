@@ -1,4 +1,4 @@
-vga_driver is the module that creates all timing signals needed for a VGA monitor at 640×480 @ 60 Hz. It does not draw graphics—it only tells the monitor where and when pixels should appear. This module produces the pixel clock, screen coordinates, sync pulses, and “active area” signals required for 640×480 VGA output, and sends a frame_done pulse every frame so your game can update once per refresh.
+This module that creates all timing signals needed for a VGA monitor at 640×480 @ 60 Hz. It does not draw graphics—it only tells the monitor where and when pixels should appear. This module produces the pixel clock, screen coordinates, sync pulses, and “active area” signals required for 640×480 VGA output, and sends a frame_done pulse every frame so your game can update once per refresh.
 
 1. Generates the VGA Pixel Clock (25 MHz)
 
