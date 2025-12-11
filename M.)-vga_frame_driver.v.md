@@ -1,4 +1,4 @@
-vga_frame_driver is the module that connects the VGA timing system to the game’s drawing logic. It works together with vga_driver and adds a framebuffer so the game can draw pixels smoothly without flicker.
+This is the module that connects the VGA timing system to the game’s drawing logic. It works together with vga_driver and adds a framebuffer so the game can draw pixels smoothly without flicker.
 
 1. Uses vga_driver to Get Pixel Coordinates & Sync Signals
 It instantiates vga_driver. This gives the module a timing map of exactly when each pixel is being drawn on screen.
