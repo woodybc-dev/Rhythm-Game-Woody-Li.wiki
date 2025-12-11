@@ -1,4 +1,4 @@
-vga_end_screen_overlay is the module that draws your result screen after the chart ends.
+This is the module that draws your result screen after the chart ends.
 
 This module only draws when end_mode = 1. Otherwise, it stays off and lets the normal game graphics show. It works in virtual coordinates (vx, vy) over a 160×120 grid and uses a tiny 3×5 pixel font to write text.
 
